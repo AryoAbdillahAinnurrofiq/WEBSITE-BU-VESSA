@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Analisis Kompleksitas Algoritma</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>Analisis Kompleksitas Algoritma</h1>
+    <p class="subtitle">Studi Kasus Pencarian Data Film</p>
+
+    <!-- DARK MODE -->
+    <div class="toggle-wrapper">
+        <button id="toggleTheme" type="button">🌙 Dark Mode</button>
+    </div>
+
+    <!-- DASHBOARD -->
+    <div class="dashboard">
+
+        <!-- SIMULASI -->
+        <div class="card">
+            <h2>Simulasi Pencarian</h2>
+
+            <label>Judul Film</label>
+            <input type="text" id="judulFilm" placeholder="Contoh: Film_500">
+
+            <label>Algoritma</label>
+            <select id="algoritma">
+                <option>Iteratif</option>
+                <option>Rekursif</option>
+            </select>
+
+            <label>Ukuran Data</label>
+            <select id="ukuranData">
+                <option>10</option>
+                <option>100</option>
+                <option>1000</option>
+                <option>10000</option>
+            </select>
+
+            <button id="btnSimulasi" type="button">Jalankan Simulasi</button>
+        </div>
+
+        <!-- HASIL -->
+        <div class="card result">
+            <h2>Hasil Pencarian</h2>
+            <p>Status : <strong>-</strong></p>
+            <p>Index : <strong>-</strong></p>
+            <p>Waktu Eksekusi : <strong>- μs</strong></p>
+        </div>
+
+    </div>
+
+    <!-- TABEL -->
+    <div class="card">
+        <h2>Tabel Perbandingan Waktu</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Ukuran Data</th>
+                    <th>Iteratif (μs)</th>
+                    <th>Rekursif (μs)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>10</td><td>2</td><td>4</td></tr>
+                <tr><td>100</td><td>8</td><td>15</td></tr>
+                <tr><td>1000</td><td>45</td><td>78</td></tr>
+                <tr><td>10000</td><td>430</td><td>760</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- GRAFIK -->
+    <div class="card">
+        <h2>Grafik Perbandingan Waktu Eksekusi</h2>
+        <canvas id="timeChart"></canvas>
+    </div>
+
+    <footer>
+        <p>Tugas Besar Analisis Kompleksitas Algoritma</p>
+        <p>Nama – NIM – Program Studi</p>
+    </footer>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
